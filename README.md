@@ -1,8 +1,10 @@
+
+
 # Integrating Typscript with Graphql using Type-Graphl, a modern framework for building Graphql Node JS APIs
 
 ### To compile the application, run `npm run build-ts`
 
-### To start the server, run `npm start`
+### To start the server, run `npm start` (it listens on port `3333`)
 
 ## Dependencies
 
